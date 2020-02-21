@@ -25,7 +25,7 @@ Welcome to the Miniterm2020 wiki!
 Morning session will start at 9:00 am; Afternoon sessions will start at 1:00 pm unless otherwise noted.
 
 ## Thursday, 2/20
-### Morning session with Hannah and Cindy
+### Morning session with Cindy (late start)
 - How to read a scientific paper
 - Introduction to halophiles
 
@@ -37,12 +37,10 @@ Morning session will start at 9:00 am; Afternoon sessions will start at 1:00 pm 
 - Plan out the experiment
 
 ## Friday, 2/21 - Lab day!
-### Morning session with Angie and Cindy
-- Group 1 will set up the growth curve in the morning
-- Group 2 will perform some biochemical assays
-### Break for lunch
+### Arrive at 11:37 am and walk from Duke Gardens to French Family Science Center
 ### Afternoon with Angie and Cindy
-- Groups swap experiments
+- Set-up growth curve plate
+- Set-up disc diffusion assays (not essays)
 
 * Over the weekend, read Schmid et al, 2009 and get ready to discuss some systems biology on Monday
 
