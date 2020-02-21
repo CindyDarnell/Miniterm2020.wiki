@@ -43,6 +43,7 @@ Morning session will start at 9:00 am; Afternoon sessions will start at 1:00 pm 
 - Set-up disc diffusion assays (not essays)
 
 * Over the weekend, read Schmid et al, 2009 and get ready to discuss some systems biology on Monday
+* Also send an email to cynthia.darnell@ncssm.edu with your team name so you can receive a link to the RStudio Cloud for data analysis. You will have to make an account but it is free and it's a really great way to practice coding without having to install a bunch of software on your computer!
 
 ## Monday, 2/24
 ### Morning session with Shannon
